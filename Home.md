@@ -11,7 +11,7 @@ iloghub (Instance Log Hub) 的意思是实时日志Hub。 通过Redis的消息�
 ## iloghub 的设计
 通过向redis 发布(publish)订阅信息作为写日志的方式，需要的客户端通过订阅redis相应的channel按需的读取实时日志。
 
-## log redis channle 的命名
+## log redis channel 的命名
 例如：log.AppName.InstanceName
 以 log. 开头
 AppName代表应用的名称
