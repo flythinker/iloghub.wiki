@@ -6,7 +6,7 @@ iloghub (Instance Log Hub) 的意思是实时日志Hub。 通过Redis的消息�
 * iloghub appender ，日志输出客户端
 * iloghub tail ，实时读取日志的客户端工具等
 * iloghub logstore ，日志持久化的工具，以及服务等
-* iloghub test , 性能测试与功能测试等
+* [iloghub test](iloghub test) , 性能测试与功能测试等
 
 ## iloghub 的设计
 通过向redis 发布(publish)订阅信息作为写日志的方式，需要的客户端通过订阅redis相应的channel按需的读取实时日志。
